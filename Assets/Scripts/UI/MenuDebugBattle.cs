@@ -26,10 +26,8 @@ public class MenuDebugBattle : Menu
     public void OnButtonBackClicked() => RequestClose();
     public void OnButtonOpenClicked() => menuManager.OpenMenu(this);
 
-    public void OnButtonForfeitClicked() 
-    {
-        BattleManager.Instance.Battle.BattleComponentEnd.EndByForfeit();
-    }
+    public void OnButtonForfeitClicked() => BattleManager.Instance.Battle.BattleComponentEnd.EndByForfeit();
+    public void OnButtonBattleMenuClicked() => UIEvents.RaiseMenuBattleCommandOpenRequested();
 
     public void OnButtonToggleEnemyAIClicked() 
     {

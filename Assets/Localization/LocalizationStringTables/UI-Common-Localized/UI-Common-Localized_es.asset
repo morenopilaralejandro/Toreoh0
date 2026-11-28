@@ -311,6 +311,26 @@ MonoBehaviour:
     m_Localized: "\xA1Se acab\xF3!"
     m_Metadata:
       m_Items: []
+  - m_Id: 25059382712344576
+    m_Localized: "Men\xFA de batalla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064832
+    m_Localized: "T\xE9cnica de lidia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064833
+    m_Localized: "T\xE9cnicas de lidia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028072673280
+    m_Localized: Abandonar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028089450496
+    m_Localized: "\xBFAbandonar la corrida?"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

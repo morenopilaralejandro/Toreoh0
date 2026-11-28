@@ -28,6 +28,8 @@ public class CharacterComponentColliderCharge : MonoBehaviour
             HandleCollisionBarrier(other);
         else if (tag == battleConfig.TagProtectObstacle)
             HandleCollisionProtectObstacle(other);
+        else if (tag == battleConfig.TagCapturePortal)
+            HandleCollisionCapturePortal(other);
     }
 
     private void HandleCollisionCharacter(Collision other) 
@@ -59,6 +61,16 @@ public class CharacterComponentColliderCharge : MonoBehaviour
         CharacterEntityBattle.CharacterComponentCharge.SetIsCharging(false);
         other.gameObject.GetComponent<ProtectObstacleComponentColliderBreak>().Break();
         CharacterEntityBattle.Character.CharacterComponentStatusEffectVolatile.ApplyStatus(StatusEffectVolatile.Stunned);
+    }
+
+    private void HandleCollisionCapturePortal(Collision other)
+    {
+        CharacterEntityBattle.CharacterComponentCharge.SetIsCharging(false);
+        // insta kill
+        CharacterEntityBattle.Character.CharacterComponentStats.ModifyStatsBattleWithClamp(Stat.Hp, -(CharacterEntityBattle.Character.CharacterComponentStats.StatsBattle.Get(Stat.Hp) + 10));
+        UIEvents.RaiseCharacterHpDecreased(CharacterEntityBattle);
+
+        other.gameObject.GetComponent<CapturePortalComponentColliderCapture>().Capture(CharacterEntityBattle);
     }
 }
 

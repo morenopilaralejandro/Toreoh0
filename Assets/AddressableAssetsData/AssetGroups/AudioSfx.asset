@@ -25,6 +25,16 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6dd9dda967ce70dd496af3829fa808f2
+    m_Address: sfx-protect_obstacle_break_default
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 834c113f832e4f935abb2f27b83235a8
+    m_Address: sfx-capture_portal_capture
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ae53605a6e5c2402c89a0c6d98536e7c
     m_Address: sfx-ui_change
     m_ReadOnly: 0
@@ -40,8 +50,23 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3f4b22dbc48e094b919c4280238ec3f
+    m_Address: sfx-essence_overflow
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c55d97e94fae91c0e8e9338f2600dea6
     m_Address: sfx-ui_scroll
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd7c3f4a57fb4df60b392dfdff736e9c
+    m_Address: sfx-barrier_break_default
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df60e17f40fd5696e9c6fae8b7943fd9
+    m_Address: sfx-capture_portal_spawn
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -56,3 +81,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: b8da4c2f1116c9fa6ae9f5407c31b737, type: 2}
     - {fileID: 11400000, guid: e76b2c4b9f2fefd3d94acc6eee17df5e, type: 2}
+    - {fileID: 11400000, guid: 38a64ddb29074a684a4870ffa73ce18c, type: 2}

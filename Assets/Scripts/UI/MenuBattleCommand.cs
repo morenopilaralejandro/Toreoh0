@@ -36,6 +36,7 @@ public class MenuBattleCommand : Menu
     public void OnButtonBackClicked() => RequestClose();
 
     // button
+    public void OnButtonForfeitClicked() => UIEvents.RaiseMenuForfeitOpenRequested();
     public void OnButtonMoveClicked() 
     {
         barMpSelectorMove.SetValue(entity.Character.CharacterComponentStatsMp.GetMpNormalized(), isInstant : true);
@@ -43,7 +44,7 @@ public class MenuBattleCommand : Menu
         textMpTrueSelectorMove.text = entity.Character.CharacterComponentStatsMp.TrueMp.ToString();
 
         UIEvents.RaiseSelectorMoveOpenRequested(sourceMove, actionMove, filterMove);
-    } 
+    }
 
     // Event
     protected override void OnEnable()

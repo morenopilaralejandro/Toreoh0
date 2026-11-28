@@ -10,6 +10,7 @@ public class Field
     public FieldComponentTilemap TilemapComponent;
     public FieldComponentProtectObstacle FieldComponentProtectObstacle;
     public FieldComponentBarrier BarrierComponent;
+    public FieldComponentCapturePortal FieldComponentCapturePortal;
 
     public Field(FieldData data) { }
     public Field(
@@ -27,6 +28,7 @@ public class Field
         TilemapComponent = new FieldComponentTilemap(this, tileMapParent);
         FieldComponentProtectObstacle = new FieldComponentProtectObstacle(data, this, parentProtectObstacle);
         BarrierComponent = new FieldComponentBarrier(this, parentBarrier);
+        FieldComponentCapturePortal = new FieldComponentCapturePortal(data, this, parentProtectObstacle);
     }
 
     public void Dispose() 
@@ -34,5 +36,6 @@ public class Field
         TilemapComponent.Clear();
         FieldComponentProtectObstacle.Clear();
         BarrierComponent.Clear();
+        FieldComponentCapturePortal.Clear();
     }
 }

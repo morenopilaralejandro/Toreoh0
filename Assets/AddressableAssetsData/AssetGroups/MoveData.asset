@@ -99,3 +99,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: 3839605139582fc3dad534ca3fad4f72, type: 2}
     - {fileID: 11400000, guid: a13bd74961f20ba1d9c7f9684276cbe1, type: 2}
+    - {fileID: 11400000, guid: 55ca1771c8cd170af95fb06ad1723f79, type: 2}

@@ -4,4 +4,6 @@ using UnityEngine;
 public class CapturePortalData : ScriptableObject
 {
     public string CapturePortalId;
+    public string SpriteAddress;
+    public string SfxAddress;
 }

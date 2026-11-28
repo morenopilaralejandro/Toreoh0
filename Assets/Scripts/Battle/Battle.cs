@@ -19,6 +19,7 @@ public class Battle
     public BattleComponentCutsceneBattle BattleComponentCutsceneBattle;
     public BattleComponentPause BattleComponentPause;
     public BattleComponentMessage BattleComponentMessage;
+    public BattleComponentEffect BattleComponentEffect;
 
     public Battle(
         BattleConfig battleConfig, 
@@ -27,7 +28,9 @@ public class Battle
         Transform tileMapParent,
         Transform parentProtectObstacle,
         Transform parentBarrier,
-        Transform parentCharacter)
+        Transform parentCharacter,
+        ParticleSystem particleSystemEssence,
+        ParticleSystem particleSystemCapture)
     {
         BattleComponentConfig = new BattleComponentConfig(battleConfig);
         BattleComponentAttributes = new BattleComponentAttributes();
@@ -45,20 +48,24 @@ public class Battle
         BattleComponentCutsceneBattle = new BattleComponentCutsceneBattle(this);
         BattleComponentPause = new BattleComponentPause(this, battleConfig);
         BattleComponentMessage = new BattleComponentMessage(this, battleConfig);
+        BattleComponentEffect = new BattleComponentEffect(this, particleSystemEssence, particleSystemCapture);
 
         BattleComponentPhase.Subscribe();
         BattleComponentWinCondition.Subscribe();
         BattleComponentEnd.Subscribe();
+        BattleComponentEffect.Subscribe();
     }
 
     public void Dispose() 
     {
         BattleComponentField.Dispose();
         BattleComponentCharacter.Dispose();
+        BattleComponentEffect.Dispose();
 
         BattleComponentPhase.Unsubscribe();
         BattleComponentWinCondition.Unsubscribe();
         BattleComponentEnd.Unsubscribe();
+        BattleComponentEffect.Unsubscribe();
     }
 
     public void UpdateInternal() 

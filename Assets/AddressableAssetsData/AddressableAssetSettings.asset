@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 4cef6991fe93563c8a102d091f3ae764
   m_currentHash:
     serializedVersion: 2
-    Hash: 25ccb55865f0c9269542bef808cefba2
+    Hash: 00000000000000000000000000000000
   m_DisableWriteTypeTree: 0
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
@@ -84,6 +84,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d9da8b8e9f18b6f808b153fcb344f405, type: 2}
   - {fileID: 11400000, guid: b3e3c17af485222288aa6a765dbbc463, type: 2}
   - {fileID: 11400000, guid: cf53fd87bcba5f1e9b9ee8e36442255f, type: 2}
+  - {fileID: 11400000, guid: 7bd6cf365657c0693ba4c9844ff08678, type: 2}
   - {fileID: 11400000, guid: eb210c5848c8c9904b11288457a30fc4, type: 2}
   - {fileID: 11400000, guid: e2efd907cb2691fc381f2ae4c354ee90, type: 2}
   - {fileID: 11400000, guid: d4dfaff2a46d9ef67b2e8e9ef5f3c010, type: 2}
@@ -95,6 +96,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a21649e518902ccf0be2118cae3a1de3, type: 2}
   - {fileID: 11400000, guid: 82a2e6d16d6cf57759ccb8a1095e0cce, type: 2}
   - {fileID: 11400000, guid: 7dc2d14e8d75031dd92be4e1e1a555d6, type: 2}
+  - {fileID: 11400000, guid: 65abbe8b42156dd89928fef7337c7df0, type: 2}
   - {fileID: 11400000, guid: ee91a179c332b45c8be916112fdba5b9, type: 2}
   - {fileID: 11400000, guid: 0a2b322438eb6fb32821ad7feb3ec899, type: 2}
   - {fileID: 11400000, guid: 36b68655c5aa5f7949e1d9d3e960715c, type: 2}
@@ -166,7 +168,9 @@ MonoBehaviour:
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: e2eb207bdb412270db2eb7bccad87051, type: 2}
-  m_InitializationObjects: []
+  - {fileID: 11400000, guid: 50e37d1e22351d4e19121b1b3b1b2a48, type: 2}
+  m_InitializationObjects:
+  - {fileID: 11400000, guid: 31f822322affb266bb9663be23e27e92, type: 2}
   m_CertificateHandlerType:
     m_AssemblyName: 
     m_ClassName: 
@@ -175,4 +179,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b8327bdb86c1ba0a0bb8240179ed4a7b, type: 2}
   - {fileID: 11400000, guid: 60187a0f402071d6e885f5f5f5e9a661, type: 2}
   - {fileID: 11400000, guid: 5ceb80c32caed3df2989aae2439792ed, type: 2}
+  - {fileID: 11400000, guid: 305a367ff3bbdf931be0c183e2d9cb16, type: 2}
   m_ActiveProfileId: 24e731e74b276368baf94484885608d6

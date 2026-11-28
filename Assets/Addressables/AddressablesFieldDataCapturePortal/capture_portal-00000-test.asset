@@ -12,4 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 68e48deb51b63eecbb7add32001d9c42, type: 3}
   m_Name: capture_portal-00000-test
   m_EditorClassIdentifier: Assembly-CSharp::CapturePortalData
-  CapturePortalId: 
+  CapturePortalId: capture_portal-00000-test
+  SpriteAddress: sprite-capture_portal-00000-test
+  SfxAddress: sfx-capture_portal_capture

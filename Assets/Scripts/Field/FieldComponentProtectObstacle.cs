@@ -20,7 +20,7 @@ public class FieldComponentProtectObstacle
 
     public void Clear()
     {
-        ListProtectObstacle.Clear();
+        // ListProtectObstacle.Clear();
         binding.CancelAndRelease();
     }
 
@@ -38,11 +38,11 @@ public class FieldComponentProtectObstacle
                 Quaternion.identity,
                 parentProtectObstacle) as GameObject;
             var entity = go.GetComponent<ProtectObstacleEntity>();
-            ListProtectObstacle.Add(entity.ProtectObstacle);
             entity.Initialize(data);
+            ListProtectObstacle.Add(entity.ProtectObstacle);
             await entity.LoadAsync();
         }
-        Clear();
+        binding.CancelAndRelease();
     }
 
     public int GetCountAllright() 

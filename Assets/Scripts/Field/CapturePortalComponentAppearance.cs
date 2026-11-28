@@ -4,6 +4,6 @@ public class CapturePortalComponentAppearance
 
     public CapturePortalComponentAppearance(CapturePortalData data) 
     {
-        //AddressProtectObstacleSprite = AddressableBuilder.GetItemIconAddress(data.ItemSpriteType.ToString().ToLower());
+        AddressSprite = data.SpriteAddress;
     }
 }

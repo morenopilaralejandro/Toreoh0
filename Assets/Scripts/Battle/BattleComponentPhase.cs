@@ -45,6 +45,8 @@ public class BattleComponentPhase
             if (hpNormalized < mapping.ThresholdHp) 
             {
                 SetBattlePhase(mapping.BattlePhase);
+                if (mapping.BattlePhase == BattlePhase.Captura)
+                    _ = AudioManager.Instance.Sfx.Play("sfx-capture_portal_spawn");
                 break;
             }
         }

@@ -33,3 +33,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: a95041954e71c646681f6ef8992f9d23, type: 2}
     - {fileID: 11400000, guid: 1a648199bc51e793c93dd7ca7d49e6b9, type: 2}
+    - {fileID: 11400000, guid: 69bd401dcb295db679c3deefef37a71b, type: 2}

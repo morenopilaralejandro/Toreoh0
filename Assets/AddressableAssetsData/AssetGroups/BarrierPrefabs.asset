@@ -26,3 +26,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: 62e8e5aa2cd580b70a69c8ad6f113727, type: 2}
     - {fileID: 11400000, guid: f9ad92ff906e922e6852ce9e644521e3, type: 2}
+    - {fileID: 11400000, guid: e91395256eaa8247b879e868a70e0a5c, type: 2}

@@ -15,3 +15,4 @@ MonoBehaviour:
   FieldId: field-00000-test-full
   ProtectObstacleId: protect_obstacle-00000-test
   FormationBarrierId: 'formation_barrier-00000-test '
+  CapturePortalId: capture_portal-00000-test

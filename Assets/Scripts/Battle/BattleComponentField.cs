@@ -24,9 +24,19 @@ public class BattleComponentField
 
     public async Task LoadAsync()
     {
+
+try 
+{
         await Field.TilemapComponent.SetAsync();
         await Field.FieldComponentProtectObstacle.LoadAsync();
         await Field.BarrierComponent.LoadAsync();
+        await Field.FieldComponentCapturePortal.LoadAsync();
+
+}
+catch (System.Exception e)
+{
+    CustomLog.Error($"{e}");
+}
     }
 
     public void Dispose() 

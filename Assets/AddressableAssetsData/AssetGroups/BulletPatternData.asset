@@ -111,3 +111,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: cf1c03b2a28518200ae00d4dce8e585c, type: 2}
     - {fileID: 11400000, guid: bb9e748def96dcb6f8846a61a6875d36, type: 2}
+    - {fileID: 11400000, guid: 41f3f3219d1211ab4a9032e51f2aa983, type: 2}

@@ -21,6 +21,14 @@ public static class UIEvents
     public static void RaiseCharacterMpDecreased(CharacterEntityBattle entity)
         => OnCharacterMpDecreased?.Invoke(entity);
 
+    public static event Action<CharacterEntityBattle> OnCharacterFainted;
+    public static void RaiseCharacterFainted(CharacterEntityBattle entity)
+        => OnCharacterFainted?.Invoke(entity);
+
+    public static event Action<CharacterEntityBattle> OnCharacterCaptured;
+    public static void RaiseCharacterCaptured(CharacterEntityBattle entity)
+        => OnCharacterCaptured?.Invoke(entity);
+
     public static event Action<string, string> OnCutsceneBattleStarted;
     public static void RaiseCutsceneBattleStarted(string name, string addressEvolution)
         => OnCutsceneBattleStarted?.Invoke(name, addressEvolution);
@@ -36,6 +44,7 @@ public static class UIEvents
     public static event Action OnBattleMessageEnded;
     public static void RaiseBattleMessageEnded()
         => OnBattleMessageEnded?.Invoke();
+
 
     // memory
     public static event Action<GameObject> OnSelectableSelected;
@@ -79,6 +88,10 @@ public static class UIEvents
     public static event Action<CharacterEntityBattle> OnMenuBattleCommandInitializeRequested;
     public static void RaiseMenuBattleCommandInitializeRequested(CharacterEntityBattle characterEntityBattle)
         => OnMenuBattleCommandInitializeRequested?.Invoke(characterEntityBattle);
+
+    public static event Action OnMenuForfeitOpenRequested;
+    public static void RaiseMenuForfeitOpenRequested()
+        => OnMenuForfeitOpenRequested?.Invoke();
 
     // selector open requested
     public static event Action<

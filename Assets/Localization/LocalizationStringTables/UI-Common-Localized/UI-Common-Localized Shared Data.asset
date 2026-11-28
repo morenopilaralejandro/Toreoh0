@@ -307,6 +307,26 @@ MonoBehaviour:
     m_Key: text_battle_message_finish
     m_Metadata:
       m_Items: []
+  - m_Id: 25074028072673280
+    m_Key: text_battle_forfeit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028089450496
+    m_Key: text_battle_forfeit_confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382712344576
+    m_Key: text_battle_command
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064832
+    m_Key: text_move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064833
+    m_Key: text_move_plural
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

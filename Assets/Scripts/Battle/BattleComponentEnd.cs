@@ -14,6 +14,7 @@ public class BattleComponentEnd
 
     private void EndInternal() 
     {
+        BattleEvents.RaiseBattleEnded();
         BattleArgs.SetForResults(battle);
         SceneLoaderManager.Instance.ReplaceGroup("SceneGroupData-BattleResult");
     }

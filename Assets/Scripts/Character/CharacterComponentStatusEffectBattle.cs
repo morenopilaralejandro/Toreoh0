@@ -96,6 +96,7 @@ public class CharacterComponentStatusEffectBattle : MonoBehaviour
         switch(status)
         {
             case StatusEffectPermanent.Fainted:
+                UIEvents.RaiseCharacterFainted(entity);
                 break;
         }
     }

@@ -40,9 +40,9 @@ public class CharacterComponentControllerTouchBattle : CharacterComponentControl
 
     protected override void ExecuteActionSwipeUp()
     {
-        CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeUp");
+        // CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeUp");
         // if (!CanAct()) return;
-        ExecuteActionSwipeDown();
+        // ExecuteActionSwipeDown();
     }
 
     protected override void ExecuteActionSwipeDown()
@@ -54,15 +54,15 @@ public class CharacterComponentControllerTouchBattle : CharacterComponentControl
 
     protected override void ExecuteActionSwipeLeft()
     {
-        CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeLeft");
+        // CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeLeft");
         // if (!CanAct()) return;
-        ExecuteActionSwipeDown();
+        // ExecuteActionSwipeDown();
     }
 
     protected override void ExecuteActionSwipeRight()
     {
-        CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeRight");
+        // CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeRight");
         // if (!CanAct()) return;
-        ExecuteActionSwipeDown();
+        // ExecuteActionSwipeDown();
     }
 }

@@ -1,6 +1,7 @@
 using UnityEngine;
 using Unity.Cinemachine;
 using System.Threading.Tasks;
+using System.Collections.Generic;
 using Aremoreno.Enums.Battle;
 
 public class BattleManager : MonoBehaviour, IAsyncSceneLoader
@@ -13,6 +14,8 @@ public class BattleManager : MonoBehaviour, IAsyncSceneLoader
     [SerializeField] private Transform parentProtectObstacle;
     [SerializeField] private Transform parentBarrier;
     [SerializeField] private Transform parentCharacter;
+    [SerializeField] private ParticleSystem particleSystemEssence;
+    [SerializeField] private ParticleSystem particleSystemCapture;
     private bool isInitialized = false;
 
     public Battle Battle;
@@ -49,11 +52,17 @@ public class BattleManager : MonoBehaviour, IAsyncSceneLoader
             parentTileMap, 
             parentProtectObstacle, 
             parentBarrier, 
-            parentCharacter);
+            parentCharacter,
+            particleSystemEssence,
+            particleSystemCapture);
+
+        Battle.BattleComponentPause.PauseBattle();
+
         await Battle.BattleComponentField.LoadAsync();
         await Battle.BattleComponentCharacter.LoadAsync();
-        // characters etc
+        await Battle.BattleComponentEffect.LoadAsync();
 
+        BattleEvents.RaiseBattleStarted(Battle);
         Battle.BattleComponentMessage.PlayMessage(BattleMessage.Fight);
         isInitialized = true;
     }

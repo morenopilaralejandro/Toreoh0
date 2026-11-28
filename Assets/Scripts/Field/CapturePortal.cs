@@ -1,11 +1,13 @@
 public class CapturePortal 
 {
-    public CapturePortalComponentAttributes AttributesComponent;
-    public CapturePortalComponentAppearance AppearanceComponent;
+    public CapturePortalComponentAttributes CapturePortalComponentAttributes;
+    public CapturePortalComponentAppearance CapturePortalComponentAppearance;
+    public CapturePortalComponentSfx CapturePortalComponentSfx;
 
     public CapturePortal(CapturePortalData data)
     {
-        AttributesComponent = new CapturePortalComponentAttributes(data);
-        AppearanceComponent = new CapturePortalComponentAppearance(data);
+        CapturePortalComponentAttributes = new CapturePortalComponentAttributes(data);
+        CapturePortalComponentAppearance = new CapturePortalComponentAppearance(data);
+        CapturePortalComponentSfx = new CapturePortalComponentSfx(data);
     }
 }

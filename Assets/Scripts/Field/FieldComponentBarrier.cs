@@ -17,7 +17,7 @@ public class FieldComponentBarrier
 
     public void Clear()
     {
-        ListBarrier.Clear();
+        // ListBarrier.Clear();
         foreach (var binding in listBinding)
             binding.CancelAndRelease();
         listBinding.Clear();
@@ -42,8 +42,8 @@ public class FieldComponentBarrier
                 listCoord[i].RotationComponent.FormationCoordRotation,
                 parentBarrier) as GameObject;
             var entity = go.GetComponent<BarrierEntity>();
-            ListBarrier.Add(entity.Barrier);
             entity.Initialize(data);
+            ListBarrier.Add(entity.Barrier);
             await entity.LoadAsync();
         }
 

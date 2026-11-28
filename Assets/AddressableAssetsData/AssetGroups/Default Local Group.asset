@@ -20,11 +20,6 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 1b890834f1973388fb3f142671eaff41
-    m_Address: sfx-ui_barrier_break_default
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3135dbb7fae7a57bc96e153a0fbacb17
     m_Address: icon-element-holy
     m_ReadOnly: 0
@@ -60,11 +55,6 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 929fdf358c985104eb250ad2b4ec6c4c
-    m_Address: sfx-ui_protect_obstacle_break_default
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: aa82a1b32c915e4e989d1da90e668019
     m_Address: icon-element-forest
     m_ReadOnly: 0
@@ -77,6 +67,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c18efc3290bd66a11a11414dda52de76
     m_Address: sprite-icon-move_category-range
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9be119b2751ce9bfb8dd7b288a9bff0
+    m_Address: prefab-CapturePortalEntity
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -106,3 +101,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: 50914609348a34cecaa322db377b02cf, type: 2}
     - {fileID: 11400000, guid: dafaf9f47ea920dd0b8369fd9dc63613, type: 2}
+    - {fileID: 11400000, guid: 4c7c7bf284754688aafe48aa7b2348d1, type: 2}

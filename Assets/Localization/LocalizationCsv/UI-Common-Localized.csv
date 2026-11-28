@@ -79,3 +79,8 @@ text_battle_result_lose,,,Derrota...
 text_battle_result_tie,,,Empate
 text_battle_message_fight,,,¡A luchar!
 text_battle_message_finish,,,¡Se acabó!
+text_battle_forfeit,,,Abandonar
+text_battle_forfeit_confirm,,,¿Abandonar la corrida?
+text_battle_command,,,Menú de batalla
+text_move,,,Técnica de lidia
+text_move_plural,,,Técnicas de lidia
