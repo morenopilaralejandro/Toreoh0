@@ -15,7 +15,8 @@ MonoBehaviour:
   m_DefaultGroup: 4cef6991fe93563c8a102d091f3ae764
   m_currentHash:
     serializedVersion: 2
-    Hash: 250cfed98ae9f419ed121c2088627889
+    Hash: 00000000000000000000000000000000
+  m_DisableWriteTypeTree: 0
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_CatalogRequestsTimeout: 0
@@ -55,27 +56,51 @@ MonoBehaviour:
     m_Id: 
   m_RemoteCatalogLoadPath:
     m_Id: 
-  m_ContentStateBuildPathProfileVariableName: 
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
   m_CustomContentStateBuildPath: 
   m_ContentStateBuildPath: 
   m_BuildAddressablesWithPlayerBuild: 0
   m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
   m_GroupAssets:
   - {fileID: 11400000, guid: 5b61eaa14920a02d9844892ed19c9e3c, type: 2}
+  - {fileID: 11400000, guid: 28460caf2e8708de8be5a4328d8457ae, type: 2}
+  - {fileID: 11400000, guid: d86ce71f88089580993cba3be44c0009, type: 2}
   - {fileID: 11400000, guid: 5f70bae5e1b8b86388d075a4eace2f38, type: 2}
+  - {fileID: 11400000, guid: 87480786326b6326aabf4b7a77754018, type: 2}
+  - {fileID: 11400000, guid: 7cc490b0831d9e019ae51705a0652211, type: 2}
   - {fileID: 11400000, guid: 7caaac5e777ed84b5bcd96bf9f3acc38, type: 2}
+  - {fileID: 11400000, guid: f8ce85ec5427d0757b010720e9124cef, type: 2}
+  - {fileID: 11400000, guid: 56df759f846bc239b80e11c8a1578e86, type: 2}
+  - {fileID: 11400000, guid: 071df543cefb445f39439cb3312b6dab, type: 2}
   - {fileID: 11400000, guid: 718e0871a3e6a4f759f7ca90e41f519e, type: 2}
   - {fileID: 11400000, guid: a9d0c89d439f5ec56a11a552e22c24d7, type: 2}
+  - {fileID: 11400000, guid: 25feee3bdd8f6bce985d194340d6e869, type: 2}
+  - {fileID: 11400000, guid: 9d8e129620c9de29a92b2f3db2d047fc, type: 2}
+  - {fileID: 11400000, guid: 57481d91801287e5ab0b68b52e6e1079, type: 2}
   - {fileID: 11400000, guid: d844570f9458e25bd8ae7d76d191be21, type: 2}
+  - {fileID: 11400000, guid: 0c0ae765ed8f7bc5e822abf2eba58b17, type: 2}
+  - {fileID: 11400000, guid: a16a6611e6ae84173a2db357f7de48e2, type: 2}
   - {fileID: 11400000, guid: 0eeeba535b398606f822742309f1dab0, type: 2}
   - {fileID: 11400000, guid: d9da8b8e9f18b6f808b153fcb344f405, type: 2}
   - {fileID: 11400000, guid: b3e3c17af485222288aa6a765dbbc463, type: 2}
+  - {fileID: 11400000, guid: cf53fd87bcba5f1e9b9ee8e36442255f, type: 2}
+  - {fileID: 11400000, guid: 7bd6cf365657c0693ba4c9844ff08678, type: 2}
+  - {fileID: 11400000, guid: eb210c5848c8c9904b11288457a30fc4, type: 2}
+  - {fileID: 11400000, guid: e2efd907cb2691fc381f2ae4c354ee90, type: 2}
   - {fileID: 11400000, guid: d4dfaff2a46d9ef67b2e8e9ef5f3c010, type: 2}
+  - {fileID: 11400000, guid: dc9d655b5f198a810a51249bd82311f9, type: 2}
+  - {fileID: 11400000, guid: 34c78fc9173b5cc94bab66b8a96d0705, type: 2}
   - {fileID: 11400000, guid: 78fc7f6c9c30702d4b5cff4bc84deb10, type: 2}
   - {fileID: 11400000, guid: 0bbd653b33c9db8b0a4667683b0edf60, type: 2}
+  - {fileID: 11400000, guid: c1b1d3ffd61854cbfaa8b494f3dc6dda, type: 2}
   - {fileID: 11400000, guid: a21649e518902ccf0be2118cae3a1de3, type: 2}
+  - {fileID: 11400000, guid: 82a2e6d16d6cf57759ccb8a1095e0cce, type: 2}
   - {fileID: 11400000, guid: 7dc2d14e8d75031dd92be4e1e1a555d6, type: 2}
+  - {fileID: 11400000, guid: 65abbe8b42156dd89928fef7337c7df0, type: 2}
   - {fileID: 11400000, guid: ee91a179c332b45c8be916112fdba5b9, type: 2}
+  - {fileID: 11400000, guid: 0a2b322438eb6fb32821ad7feb3ec899, type: 2}
+  - {fileID: 11400000, guid: 36b68655c5aa5f7949e1d9d3e960715c, type: 2}
+  - {fileID: 11400000, guid: e156f2f6aeed871e7b270e948c2a3338, type: 2}
   m_BuildSettings:
     m_LogResourceManagerExceptions: 1
     m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
@@ -126,10 +151,26 @@ MonoBehaviour:
     - NpcData
     - ChestData
     - ShopData
+    - FormationCoordData
+    - FormationData
+    - FieldData
+    - ProtectObstacleData
+    - BarrierData
+    - CapturePortalData
+    - FormationBarrierData
+    - TeamData
+    - MoveData
+    - WingData
+    - ArmorData
+    - WeaponData
+    - BulletData
+    - BulletPatternData
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: e2eb207bdb412270db2eb7bccad87051, type: 2}
-  m_InitializationObjects: []
+  - {fileID: 11400000, guid: 50e37d1e22351d4e19121b1b3b1b2a48, type: 2}
+  m_InitializationObjects:
+  - {fileID: 11400000, guid: 31f822322affb266bb9663be23e27e92, type: 2}
   m_CertificateHandlerType:
     m_AssemblyName: 
     m_ClassName: 
@@ -138,4 +179,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b8327bdb86c1ba0a0bb8240179ed4a7b, type: 2}
   - {fileID: 11400000, guid: 60187a0f402071d6e885f5f5f5e9a661, type: 2}
   - {fileID: 11400000, guid: 5ceb80c32caed3df2989aae2439792ed, type: 2}
+  - {fileID: 11400000, guid: 305a367ff3bbdf931be0c183e2d9cb16, type: 2}
   m_ActiveProfileId: 24e731e74b276368baf94484885608d6

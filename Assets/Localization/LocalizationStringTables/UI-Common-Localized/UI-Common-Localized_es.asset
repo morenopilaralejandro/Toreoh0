@@ -191,10 +191,6 @@ MonoBehaviour:
     m_Localized: "\xBFQuieres sobrescribir los datos guardados?"
     m_Metadata:
       m_Items: []
-  - m_Id: 10510561600872453
-    m_Localized: Luchar
-    m_Metadata:
-      m_Items: []
   - m_Id: 10930839170588672
     m_Localized: Voltear pantallas
     m_Metadata:
@@ -273,6 +269,66 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 12328188400902144
     m_Localized: "\xBFVolver al men\xFA principal?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258751819776
+    m_Localized: Luchar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511552
+    m_Localized: Varas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511553
+    m_Localized: Banderillas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511554
+    m_Localized: Muerte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511555
+    m_Localized: Captura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23976663760773120
+    m_Localized: "\xA1Victoria!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23976663815299072
+    m_Localized: Derrota...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23976663815299073
+    m_Localized: Empate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24627254723878912
+    m_Localized: "\xA1A luchar!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24627254749044736
+    m_Localized: "\xA1Se acab\xF3!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382712344576
+    m_Localized: "Men\xFA de batalla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064832
+    m_Localized: "T\xE9cnica de lidia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064833
+    m_Localized: "T\xE9cnicas de lidia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028072673280
+    m_Localized: Abandonar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028089450496
+    m_Localized: "\xBFAbandonar la corrida?"
     m_Metadata:
       m_Items: []
   references:

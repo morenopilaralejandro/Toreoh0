@@ -1,0 +1,306 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e88e356ce72e197894b17fea68ba57c, type: 3}
+  m_Name: BattleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::BattleConfig
+  IsEnemyAIEnable: 0
+  IsInfiniteHpEnable: 0
+  IsDamageBoostEnable: 0
+  DamageBoost: 100
+  IsDebugCaptureEnable: 0
+  TagCharacter: Character
+  TagBarrier: Barrier
+  TagProtectObstacle: ProtectObstacle
+  TagCapturePortal: CapturePortal
+  ListBattlePhaseMapping:
+  - BattlePhase: 3
+    ThresholdHp: 0.25
+    ListLocalizationReferenceStyleMapping:
+    - Style: 0
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511555
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+    - Style: 1
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511555
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+  - BattlePhase: 2
+    ThresholdHp: 0.45
+    ListLocalizationReferenceStyleMapping:
+    - Style: 0
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511554
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+    - Style: 1
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511554
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+  - BattlePhase: 1
+    ThresholdHp: 0.75
+    ListLocalizationReferenceStyleMapping:
+    - Style: 0
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511553
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+    - Style: 1
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511553
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+  - BattlePhase: 0
+    ThresholdHp: 2
+    ListLocalizationReferenceStyleMapping:
+    - Style: 0
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511552
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+    - Style: 1
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 21083258831511552
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+  TimeScaleDefault: 1
+  TimeScaleFrozen: 0
+  CountBarrier: 0
+  CountCapturePortal: 1
+  CountProtectObstacle: 3
+  ListCoordProtectObstacles:
+  - {fileID: 11400000, guid: 49be7d12998711c5fa6cd86493b05fe6, type: 2}
+  - {fileID: 11400000, guid: d9a5c0dce6b9117299c5555cf7ad06fa, type: 2}
+  - {fileID: 11400000, guid: f96e9438809ed9343b30c230d283cfd4, type: 2}
+  - {fileID: 11400000, guid: 23e2ef2ba45cb89568c42c6ecc09c6ed, type: 2}
+  - {fileID: 11400000, guid: 09cbab0f827ddca7bb5392792ea08d8a, type: 2}
+  - {fileID: 11400000, guid: c78776358750efee5bcaf718d4976ee9, type: 2}
+  - {fileID: 11400000, guid: 06979855c44ccd49e8cd0ee9356faf14, type: 2}
+  - {fileID: 11400000, guid: 790bd59015cd5d902b9798b47071ef7d, type: 2}
+  - {fileID: 11400000, guid: a7df886b81e032874a51ceabc1a670a5, type: 2}
+  - {fileID: 11400000, guid: 43242af8a02f42205a8ac9ba4e4cd136, type: 2}
+  - {fileID: 11400000, guid: 2e01cb117a5810d3bb273ada56112be1, type: 2}
+  - {fileID: 11400000, guid: ff7527e99982adb7cb9725342429f4cb, type: 2}
+  ListCoordCharacter:
+  - BattleSide: 0
+    FormationCoordData: {fileID: 11400000, guid: cea5b9872f2a08c86b49e651544a2a0f, type: 2}
+    RotationX: 0
+    RotationY: 1
+    RotationZ: 0
+  - BattleSide: 1
+    FormationCoordData: {fileID: 11400000, guid: cdd2ae923ad03abc896fd649c22384e0, type: 2}
+    RotationX: 0
+    RotationY: -1
+    RotationZ: 0
+  - BattleSide: 2
+    FormationCoordData: {fileID: 11400000, guid: 0872878b7d095794aa9c993c5b33e866, type: 2}
+    RotationX: 1
+    RotationY: 0
+    RotationZ: 0
+  - BattleSide: 3
+    FormationCoordData: {fileID: 11400000, guid: a4874cac91150a5f58aa2374045e476e, type: 2}
+    RotationX: -1
+    RotationY: 0
+    RotationZ: 0
+  MeshBullet: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+  MaterialBullet: {fileID: 2100000, guid: 68f48a23d5c4c01b3bcfd72bc2415ea1, type: 2}
+  LayerObstacleBullet:
+    serializedVersion: 2
+    m_Bits: 128
+  ListBattleMessageMapping:
+  - BattleMessage: 0
+    Duration: 1
+    ListMappingReference:
+    - Style: 0
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 24627254723878912
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+    - Style: 1
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 24627254723878912
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+  - BattleMessage: 1
+    Duration: 1
+    ListMappingReference:
+    - Style: 0
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 24627254749044736
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+    - Style: 1
+      LocalizedString:
+        m_TableReference:
+          m_TableCollectionName: GUID:735824408b5855db8be90f3ec8f1c914
+        m_TableEntryReference:
+          m_KeyId: 24627254749044736
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+        m_LocalVariables: []
+      LocalizedSprite:
+        m_TableReference:
+          m_TableCollectionName: 
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+        m_FallbackState: 0
+        m_WaitForCompletion: 0
+  references:
+    version: 2
+    RefIds: []

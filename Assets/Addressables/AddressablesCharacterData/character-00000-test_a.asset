@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a73ee0ea1f7e84baddc4e3dbaabcee, type: 3}
+  m_Name: character-00000-test_a
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  CharacterId: character-00000-test_a
+  Element0: 8
+  Element1: 0
+  StatHp: 100
+  StatMeleeAttack: 100
+  StatMeleeDefense: 100
+  StatRangeAttack: 100
+  StatRangeDefense: 100
+  StatSpeed: 100
+  MoveLv0: 0
+  MoveLv1: 10
+  MoveLv2: 20
+  MoveLv3: 30
+  MoveId0: move-00003-twin_band
+  MoveId1: move-00004-killer_slash
+  MoveId2: move-00005-jinga_beam
+  MoveId3: move-00006-galaxy_storm_break
+  MoveIdMelee: move-00002-muleta_slash
+  MoveIdRange: move-00001-banderilla_shot
+  WingId: 

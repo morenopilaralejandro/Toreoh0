@@ -11,4 +11,10 @@ public class AddressableConfig : ScriptableObject
     public string SeparatorPathSub;
     public string PathCharacterPortrait;
     public string PathItemIcon;
+    public string PathProtectObstacleSprite;
+    public string PathFieldTileMap;
+    public string PathBarrierPrefab;
+    public string PathCharacterPrefab;
+    public string PathElementIcon;
+    public string PathMoveCategoryIcon;
 }

@@ -267,8 +267,64 @@ MonoBehaviour:
     m_Key: symbol_greater
     m_Metadata:
       m_Items: []
-  - m_Id: 10510561600872453
-    m_Key: text_battle
+  - m_Id: 21083258751819776
+    m_Key: text_main_menu_battle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511552
+    m_Key: text_battle_phase_varas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511553
+    m_Key: text_battle_phase_banderillas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511554
+    m_Key: text_battle_phase_muerte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21083258831511555
+    m_Key: text_battle_phase_captura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23976663760773120
+    m_Key: text_battle_result_win
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23976663815299072
+    m_Key: text_battle_result_lose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23976663815299073
+    m_Key: text_battle_result_tie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24627254723878912
+    m_Key: text_battle_message_fight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24627254749044736
+    m_Key: text_battle_message_finish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028072673280
+    m_Key: text_battle_forfeit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25074028089450496
+    m_Key: text_battle_forfeit_confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382712344576
+    m_Key: text_battle_command
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064832
+    m_Key: text_move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25059382771064833
+    m_Key: text_move_plural
     m_Metadata:
       m_Items: []
   m_Metadata:

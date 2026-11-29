@@ -11,7 +11,8 @@ namespace Aremoreno.Enums.CSVImporter
         Enum,
         EnumList,
         // class
-        ItemRewardList
+        ItemRewardList,
+        BulletPatternMappingList
     }
 
     public enum EnumGenericType 
@@ -22,6 +23,11 @@ namespace Aremoreno.Enums.CSVImporter
         ItemCategory,
         ItemSpriteType,
         ItemUsageContext,
-        CurrencyType
+        CurrencyType,
+        BarrierType,
+        BulletMotionType,
+        MoveCategory,
+        MoveCommandType,
+        Element
     }
 }

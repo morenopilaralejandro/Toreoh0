@@ -242,7 +242,7 @@ GameObject:
   - component: {fileID: 2726520073180846018}
   - component: {fileID: 6731143285415548476}
   - component: {fileID: 2314130956875360962}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: CanvasTop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -348,6 +348,7 @@ MonoBehaviour:
   canvas: {fileID: 2566359243770597892}
   rectTransformDebug: {fileID: 8041646030684984140}
   sortingLayerName: UI
+  planeDistance: 0.1000009
 --- !u!1 &4208748194009099814
 GameObject:
   m_ObjectHideFlags: 0

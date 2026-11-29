@@ -1,0 +1,702 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BulletData
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BulletData
+  m_GUID: 6a84a20a100337d2a9aa25f94f353900
+  m_SerializeEntries:
+  - m_GUID: 000c6f20ad378212a8e33e5fd65f3668
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00006-beam_evil_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 015041f538315c9078e4474bc62e618d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 017c2762d0be89bf8ad94566aa5561a4
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 01e12beab2d56e462a9a27d30d916b81
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_9.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02ac79eb4bd0bc50c8c7d8115970c2eb
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 047543e3bca411712a93822ab47d9fc4
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_7.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08828763f48ec9c618ec5b698504598c
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a1b61aa90d480e9eb7eab8e0ac837cd
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c6e9b6c8e4fd58f3bca79b0684e9698
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e5b85016226574ffa0825644a9ef8ab
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00001-line_uniform_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ea4886ea639a6f1fac84aafb364f875
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00006-beam_evil_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fb0f8b045a62597ea4a96e5075524b9
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16685b5a4c48b6883a4f084f434f2cda
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_17.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17a89d75c02d2e285b16f47876c6cb87
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ba112afbb76bf8208682c6d9dbc5bf0
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_12.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26426ade49ec30e3dba4db0058931a5c
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_11.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26832be085235e84aaf9fd419da4b681
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_20.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 295d01760885a8831aaa57bf197ff07d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e8033a258383efb99d62e618a97cfb0
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2eb45e46c10f5425ab3ba7ee4a384248
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f68cde4f0268e7e18e2b89c6f0c0d04
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30589648bc1adf8e4994abb0af6b92de
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32105fc5c15de49158ae8a41637cba1e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32335d20fec1a528eb141090768eb527
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_11.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32b803684e5a5c46bbaa1abb14f36020
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00006-beam_evil_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35294d41fe9af27488608351aacd04e6
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37e28ab3224cb8359937f772ac6e33bb
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00008-slash_triple_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37f764d283edc71f8b6ad50a367f5fec
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3aa7fbbbd9eee030ca9db5763b9e6b1a
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b5bdd34be1f2d35e84c410ee0d2fb83
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4325cb06fb880568eae8fb00974f8546
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 451735df978ad91119d3baa7c76d2e64
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00004-line_triple_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 480579fa797573d7baa472ebc4b407cf
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_7.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4811ad12d672f6ceb84fb4355ba5d82a
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_18.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 486e6e523d0345b839b1e40656b788e9
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a1313360f9e457058d096c32d0378f9
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c66d92f696505829ae70b0fbc2a7be9
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e747718f4d0e081282270487f402296
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5acd11ab478b5aca6872b499876b2b90
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_9.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5cc34dc77eccda2d084e212a8bc69557
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ee9af3f0c55d0f57bb628ca4d3e3c9a
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00008-slash_triple_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f71814d9b22d52bab3155928eeaf499
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 604c4d91e8d7d3600a1620b679351667
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_10.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 613574f831cde5fd9bd69cea30d7fb80
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_23.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6166b2168386a2348b1a8c53e2bf59c9
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_11.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61779665b8e3b74adae21eef218ab973
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00007-slash_single_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6386360d32b6a6f978c287b2e510226d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_19.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63f2328927778368dad14306e2d9026e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00000-test_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6dde1c1332ee8bdd0a05f64aa61d72a6
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_7.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e6b881bc64f56e79893f6d2479c879e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_15.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70a5485bf1ae2b06698a0ad94d8981f6
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70d7634ad4f766b3e89d869acb9a9ebb
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_21.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71ebb96eaa4c49536a8e4f11f4edccd2
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77ce9d96746d8d10796da023c5d6db77
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c5dbcb80152594ccb8300e31c2f6ea6
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e59fb5fe09a839db92a2643e138a65c
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e660e38168b321319ab1d2416ea8475
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_7.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ec719dfa79be999da4cdebe934136a7
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8026363b88c6df71eb660d82ba969361
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_8.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80d9238ca09cbfe7c8dc5ad1476e0606
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82bb3b5b067f3c2a190670c8d723c871
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00003-line_double_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83b58a898aa78f77dadd1f1f8ebaed1e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85dddd18598965948a67d2d4fb911d7d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_14.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8acef3ff35eb57360bcb6759b14412c1
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8ca53112d178a6e4eb8767afe024ca9c
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00002-line_accel_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 901eb05cf20f27b639164eae14d396ee
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_14.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9876c9dd03d457a528959901aa393a85
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00006-beam_evil_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ef06917dcb7fcae58ecf1615c5285a6
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_8.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a23f81adbd6d0fac0b8036aef597d43e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_13.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7a343ea8d7154d0791919357214f67d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_4.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa82fbed03f19817ca78a8805ae050b2
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00003-line_double_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acd7be18ffabb3070a1100aa3a3f77e1
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aee950ff9887316218a67124d271e559
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af767c62dade37699af01273e925fd02
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b03fc9608e16eb033af1ea586b3ef7aa
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_7.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b080302fb85f7a7f081360630b6e9a25
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4a1f51b1429ac7e7baa619d9b7f313d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_15.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b61b28c8a764cd0a784aecb2ef6e3279
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_15.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7d9f3492360ababa983a87675c93c6d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_14.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb95d1141d0cea861b3277064462cf13
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_13.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c043a6bdaf4b0c5ef9b69aa7754f5c32
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00004-line_triple_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c42c6b0216ebc7d38a68888ff6dc79c2
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_22.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8c50ee13940f2c7e8425da28dd5cb29
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_10.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8e4f5edb4640287ba429b3620bde9dc
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_16.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbec24a566ce7eb5f8c3e020d32843b4
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00008-slash_triple_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc1d2121f0a9c0fa4b79b36fb667f104
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00004-line_triple_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc82d2aa2f633a62c9e0d835bcdcfdd5
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccadd87bace0e8875a25587f865d1640
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_1.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd00b8a9941c7ed0882b4a607a6a028d
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00010-spiral_double_a_5.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd911bdd5876d10eaa3b4adbf06439a4
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_7.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8942642947330a179ea97f17684e5b8
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_10.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d90d24d0cebe47d87a83d67fb44b49d6
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_8.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e005294373ac38dd9a3781624a1f1dce
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_9.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0600c8f12ad3d3f48480fdef7633a1e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00006-beam_evil_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0886891f3152caae8b352f6267be950
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_14.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1aa99fd7f52c2b8890cc9d11dad88fb
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_12.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e43b7dc055cec403987af68e680c99d2
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4d7fdd2b83e49d12ae771be09564b56
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5fe3ea160604ba6b825c4c326f0ccf3
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_12.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e84ca4ae5a2ffc9f992bc46eacc7f2e7
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_10.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8def1335592549f48f41ee47d55e279
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e95e835a0a7ab1e74812c2a9e8bcd672
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00006-beam_evil_0.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ea4629ddba56586ef9a58b04f6d20d6f
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_15.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eab1c2a83d2c544d298e1b3ac0ddb09e
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_13.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eac35cdd961e738d6a3890b82c074376
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_9.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ead399ae18195476bb691f5ff8c42a67
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00005-beam_good_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef08acbec353940b8812db47172b7da4
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_8.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5d7928ab511652de882a795c08eb833
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00009-earthquake_2.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f71c5bb427016bff09aaaca20f6072c7
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00011-spiral_quadruple_a_6.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7d9e96d1a60594e49c17717b170db8a
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_12.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd815878814ac6ebcac32b0aefee57f8
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00012-spiral_quadruple_b_11.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe93c6937d09868a380ee22631ab9522
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00013-spiral_quadruple_c_13.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffb48a3f994c289bf8561487545f74b7
+    m_Address: Assets/Addressables/AddressablesBulletData/bullet-bullet_pattern-00014-spiral_sextuple_a_3.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletData
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fd8f0a373a4da231f8de6474b1779402, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ef225145fad84352a92d5b403db5b89f, type: 2}
+    - {fileID: 11400000, guid: 67e9c12a4d1b9867c875e90d12ef7780, type: 2}
+    - {fileID: 11400000, guid: b0ac06ed87c26be6fb1a40eef3c2ac20, type: 2}

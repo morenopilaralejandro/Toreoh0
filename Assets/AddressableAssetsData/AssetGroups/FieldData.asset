@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: FieldData
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: FieldData
+  m_GUID: 2f5792553876ae989bac7948272d28de
+  m_SerializeEntries:
+  - m_GUID: 1f2d8697cf6b2584dbf7d04906f8d932
+    m_Address: Assets/Addressables/AddressablesFieldData/FieldData.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - FieldData
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fd8f0a373a4da231f8de6474b1779402, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 14ed85d0021b41355b9740e6f93aa1df, type: 2}
+    - {fileID: 11400000, guid: 1ab411036743eeb59a480cf2a807fc88, type: 2}
+    - {fileID: 11400000, guid: fbe625419c6b1cb3da39559d4b74c8b7, type: 2}

@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ac33a1aeeb0c27929fc86743d77faae, type: 3}
+  m_Name: CharacterConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterConfig
+  LevelMin: 1
+  LevelMax: 99
+  ScalingBase: 500
+  ScalingMultiplier: 1
+  ScalingExponent: 0
+  ScalingStrategy: 1
+  StatusDurationStun: 5
+  RadiusHit: 0.55
+  RadiusGrace: 0.8
+  RadiusVisual: 0.8
+  ChargeBaseDamage: 300
+  ChargeFrameRecovery: 64
+  RangeMelee: 2
+  ListStatsScalingMapping:
+  - Stat: 0
+    ScalingStrategy: 0
+    ScalingRatioMin: 0.4
+    ScalingRatioMax: 1
+    ScalingExponent: 2
+  - Stat: 2
+    ScalingStrategy: 1
+    ScalingRatioMin: 0.1
+    ScalingRatioMax: 1
+    ScalingExponent: 2
+  - Stat: 3
+    ScalingStrategy: 1
+    ScalingRatioMin: 0.1
+    ScalingRatioMax: 1
+    ScalingExponent: 2
+  - Stat: 4
+    ScalingStrategy: 1
+    ScalingRatioMin: 0.1
+    ScalingRatioMax: 1
+    ScalingExponent: 2
+  - Stat: 5
+    ScalingStrategy: 1
+    ScalingRatioMin: 0.1
+    ScalingRatioMax: 1
+    ScalingExponent: 2
+  - Stat: 6
+    ScalingStrategy: 1
+    ScalingRatioMin: 0.1
+    ScalingRatioMax: 1
+    ScalingExponent: 2
+  ListFatigueMapping:
+  - FatigueState: 2
+    ThresholdHp: 10
+    FatigueMultiplier: 0.45
+  - FatigueState: 1
+    ThresholdHp: 20
+    FatigueMultiplier: 0.7
+  - FatigueState: 0
+    ThresholdHp: 2147483647
+    FatigueMultiplier: 1
+  ListScalingDifficultyMapping:
+  - AIDifficulty: 0
+    Level: 15
+  - AIDifficulty: 1
+    Level: 35
+  - AIDifficulty: 2
+    Level: 50
+  - AIDifficulty: 3
+    Level: 80
+  - AIDifficulty: 4
+    Level: 90
+  - AIDifficulty: 5
+    Level: 100

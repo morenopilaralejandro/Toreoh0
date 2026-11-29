@@ -39,6 +39,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - SceneGroupData
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c7eb1b32933e1c0e888a1a4fc9e0cc6
+    m_Address: Assets/Addressables/AddressablesSceneGroupData/SceneGroupData-BattleResult.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SceneGroupData
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c46177f20588c9f8c864ca8191d54460
     m_Address: Assets/Addressables/AddressablesSceneGroupData/SceneGroupData-Credits.asset
     m_ReadOnly: 0
@@ -57,3 +63,4 @@ MonoBehaviour:
     m_Schemas:
     - {fileID: 11400000, guid: 80c7681a9dfa81e0e900fb792a8cc01f, type: 2}
     - {fileID: 11400000, guid: 1b9596583f0952a888e475b57f2bbe82, type: 2}
+    - {fileID: 11400000, guid: 0c421079833b956c1851acbc00340e09, type: 2}

@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BulletPatternData
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: BulletPatternData
+  m_GUID: 56bd23cd9f24e6e5caabc83b00624fb8
+  m_SerializeEntries:
+  - m_GUID: 004519be7d516b042b00fc25ebf3126b
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00000-test.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11d78f19c6a405c5c8bb776c062f2130
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00013-spiral_quadruple_c.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44843e2b48d0a77eea6754a03f0f592a
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00001-line_uniform.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49c9b28fbd04b6cce9576f7aebaab0d5
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00011-spiral_quadruple_a.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ad7755bf2f6c223586812e29925b6f2
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00008-slash_triple.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60ac7119dc449bc55b2098c1b3d7aa41
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00005-beam_good.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67eb6cf44a1e0384d8fe37d31e568b42
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00002-line_accel.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 764f6799dc7ae09ada8b65194bd43319
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00012-spiral_quadruple_b.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9047512fb356b9255a4b3450aa0166cb
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00010-spiral_double_a.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9bb4df32a3769c74da1384e18875bc54
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00009-earthquake.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a09cfbdaf7f5040498b2a9965a8b5fbb
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00003-line_double.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5dfb52623d9e7de99d3ad554e3a17ab
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00014-spiral_sextuple_a.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7c6564141274fcba86ba7310ebaddbb
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00006-beam_evil.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dfd23b5e7cfc3072fb4863b4f4c62064
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00004-line_triple.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4ccb6019b8123876b0b596a9f0d0b3f
+    m_Address: Assets/Addressables/AddressablesBulletPatternData/bullet_pattern-00007-slash_single.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - BulletPatternData
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fd8f0a373a4da231f8de6474b1779402, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: cf1c03b2a28518200ae00d4dce8e585c, type: 2}
+    - {fileID: 11400000, guid: bb9e748def96dcb6f8846a61a6875d36, type: 2}
+    - {fileID: 11400000, guid: 41f3f3219d1211ab4a9032e51f2aa983, type: 2}

@@ -69,4 +69,18 @@ symbol_brackets_curly_open,{,{,{
 symbol_brackets_curly_close,},},}
 symbol_less,<,<,<
 symbol_greater,>,>,>
-text_battle,,,Luchar
+text_main_menu_battle,,,Luchar
+text_battle_phase_varas,,,Varas
+text_battle_phase_banderillas,,,Banderillas
+text_battle_phase_muerte,,,Muerte
+text_battle_phase_captura,,,Captura
+text_battle_result_win,,,¡Victoria!
+text_battle_result_lose,,,Derrota...
+text_battle_result_tie,,,Empate
+text_battle_message_fight,,,¡A luchar!
+text_battle_message_finish,,,¡Se acabó!
+text_battle_forfeit,,,Abandonar
+text_battle_forfeit_confirm,,,¿Abandonar la corrida?
+text_battle_command,,,Menú de batalla
+text_move,,,Técnica de lidia
+text_move_plural,,,Técnicas de lidia

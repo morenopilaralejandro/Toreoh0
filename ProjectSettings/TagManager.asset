@@ -6,6 +6,10 @@ TagManager:
   tags:
   - CharacterMain
   - Interactable
+  - Character
+  - Barrier
+  - ProtectObstacle
+  - CapturePortal
   layers:
   - Default
   - TransparentFX
@@ -14,7 +18,7 @@ TagManager:
   - Water
   - UI
   - CharacterWorldTransition
-  - 
+  - Obstacle
   - 
   - 
   - 

@@ -27,4 +27,22 @@ public static class AddressableBuilder
 
     public static string GetItemIconAddress(string id) =>
         BuildAddress(config.PathItemIcon, id);
+
+    public static string GetProtectObstacleSpriteAddress(string id, string state) =>
+        BuildAddress(config.PathProtectObstacleSprite, id, state);
+
+    public static string GetFieldTileMapAddress(string id) =>
+        BuildAddress(config.PathFieldTileMap, id);
+
+    public static string GetBarrierPrefabAddress(string id) =>
+        BuildAddress(config.PathBarrierPrefab, id);
+
+    public static string GetCharacterPrefabAddress(string id) =>
+        BuildAddress(config.PathCharacterPrefab, id);
+
+    public static string GetElementIconAddress(string id) =>
+        BuildAddress(config.PathElementIcon, id);
+
+    public static string GetMoveCategoryIconAddress(string id) =>
+        BuildAddress(config.PathMoveCategoryIcon, id);
 }
