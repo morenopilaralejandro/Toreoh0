@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: animation_override-battle-character-00001-jinga_base
+  m_Controller: {fileID: 9100000, guid: 1f46179f499e2f539a57bbe3bce78554, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 47473ef2696daf371ab2239953dd3f6f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 382274b61012b74ebbaf4512911cd404, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8a6042147f25e24a78de698d42d03de8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b74056214d62bc0eb805eeaa30753521, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7e8686705e05c45cb94cbddca4166b35, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 928941f14bfabcc9fb1d636eb9e26dba, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cef80cd01f2c6837986da51c7eed03fe, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 928941f14bfabcc9fb1d636eb9e26dba, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fdf89cfe5b0e88dc5983d266883384cd, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2bcac035ce17e0d43bd14d4e93e2999c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 141b668557a6ec5bbb52e1d63ce2ff9f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5db895bff0ec2f9fea02acd78c4f63f3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 06b75763e774f83e38c6fb9d0339f676, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 50a0b547089474d41a2c761ed774e121, type: 2}
