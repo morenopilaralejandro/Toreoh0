@@ -10,7 +10,9 @@ public class CharacterEntityBattle : CharacterEntity
     public CharacterComponentAI CharacterComponentAI;
     public CharacterComponentCharge CharacterComponentCharge;
     public CharacterComponentStatusEffectBattle CharacterComponentStatusEffectBattle;
-    public CharacterComponentAIDecisionMove CharacterComponentAIDecisionMove; 
+    public CharacterComponentAIDecisionMove CharacterComponentAIDecisionMove;
+    public CharacterComponentMovePerform CharacterComponentMovePerform;
+    public CharacterComponentAnimationController CharacterComponentAnimationController;
 
     // lifecycle
     public void InitializeForBattle(Character character)
@@ -24,6 +26,7 @@ public class CharacterEntityBattle : CharacterEntity
         CharacterComponentAI = new CharacterComponentAI(this);
         CharacterComponentCharge = new CharacterComponentCharge(this);
         CharacterComponentAIDecisionMove = new CharacterComponentAIDecisionMove(this);
+        CharacterComponentMovePerform = new CharacterComponentMovePerform(this);
 
         this.Character.CharacterComponentFatigue.Subscribe();
         this.CharacterComponentAIBehaviour.Subscribe();

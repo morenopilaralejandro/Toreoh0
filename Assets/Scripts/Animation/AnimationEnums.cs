@@ -13,20 +13,17 @@ namespace Aremoreno.Enums.Animation
         High = 2
     }
 
-    public enum CharacterAnimationState 
+    public enum CharacterAnimationBattleState
     {
         Idle = 0,
-        Walk = 1,
-        Run = 2,
-        Jump = 3,
-        Combat = 4,
-        Emote = 5,
-        Slash = 6,
-        Taunt = 7,
-        Spellcast = 8,
-        Special = 9,
-        Transform = 10,
-        Wing = 11
+        Melee = 1,
+        Range = 2,
+        Bait = 3,
+        Charge = 4,
+        Essence = 5,
+        Run = 6,
+        Stun = 7,
+        Wing = 8
     }
 
     public enum CharacterDirection

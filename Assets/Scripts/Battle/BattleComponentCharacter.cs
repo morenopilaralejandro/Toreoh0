@@ -58,7 +58,7 @@ public class BattleComponentCharacter
         // same for assist characters (start deactivated)
 
         battle.BattleComponentTeam.EnableControlledCharacter();
-        Dispose();
+        // Dispose();
     }
 
     public void Dispose() 

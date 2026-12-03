@@ -135,6 +135,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4645092746599579891}
   - component: {fileID: 7226605723026479156}
+  - component: {fileID: 5220419188158162412}
   m_Layer: 0
   m_Name: CharacterModel
   m_TagString: Untagged
@@ -175,6 +176,28 @@ MonoBehaviour:
   model: {fileID: 4645092746599579891}
   speedRotation: 20
   upwards: {x: 0, y: 0, z: -1}
+--- !u!95 &5220419188158162412
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1254868656024971977}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 2
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1664738721779732068
 GameObject:
   m_ObjectHideFlags: 0
@@ -799,6 +822,7 @@ GameObject:
   - component: {fileID: 5982599110402086376}
   - component: {fileID: 6316843108763528475}
   - component: {fileID: 2595076321731962219}
+  - component: {fileID: 2474930076042544402}
   m_Layer: 0
   m_Name: CharacterEntityBattle
   m_TagString: Character
@@ -869,6 +893,7 @@ MonoBehaviour:
   CharacterIndicatorBattleSide: {fileID: 7292042451540590027}
   CharacterComponentStateLock: {fileID: 5982599110402086376}
   CharacterComponentStatusEffectBattle: {fileID: 2595076321731962219}
+  CharacterComponentAnimationController: {fileID: 2474930076042544402}
 --- !u!114 &121233843214111118
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -928,6 +953,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterComponentStatusEffectBattle
   entity: {fileID: 2225795152639815141}
+--- !u!114 &2474930076042544402
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8467952462389569587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05e74e423a732612b8f8175db904ef78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterComponentAnimationController
+  animator: {fileID: 5220419188158162412}
 --- !u!1 &9112938266258299608
 GameObject:
   m_ObjectHideFlags: 0

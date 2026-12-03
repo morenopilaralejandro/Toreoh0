@@ -1,4 +1,5 @@
 using UnityEngine;
+using Aremoreno.Enums.Animation;
 using Aremoreno.Enums.Battle;
 using Aremoreno.Enums.Character;
 
@@ -19,8 +20,6 @@ public class CharacterComponentAI
     private float speedRotation;
     // private float acceleration;
 
-    private float rangeMeleeSqr;
-
     private float decisionDelayMin;
     private float decisionDelayMax;
 
@@ -39,7 +38,6 @@ public class CharacterComponentAI
     {
         this.entity = entity;
 
-        rangeMeleeSqr = entity.Character.CharacterComponentConfig.Config.RangeMelee * entity.Character.CharacterComponentConfig.Config.RangeMelee;
         StateMachineAI = new CharacterComponentStateMachine<AIState>();
         speedMovement = entity.Character.CharacterComponentSpeed.SpeedMovement;
         speedRotation = entity.CharacterComponentModel.SpeedRotation;
@@ -135,6 +133,9 @@ public class CharacterComponentAI
     {
         switch (StateMachineAI.State) 
         {
+            case AIState.Idle:
+                ActIdle();
+                break;
             case AIState.Attack:
                 ActAttack();
                 break;   
@@ -151,6 +152,12 @@ public class CharacterComponentAI
     }
 
     // logic
+    private void ActIdle() 
+    {
+        if (entity.CharacterComponentStateLock.IsStateLocked) return;
+        entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Idle);
+    }
+
     private void ActCharge() 
     {
         if (entity.CharacterComponentCharge.HasPendingCharge) 
@@ -164,6 +171,7 @@ public class CharacterComponentAI
         else if (entity.CharacterComponentCharge.IsCharging)
         {
             // execute charge
+            entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Charge);
             destinationDirection = positionLastCharger - entity.transform.position;
             if (!HasArrivedCharge())
                 MoveTowards();
@@ -174,12 +182,14 @@ public class CharacterComponentAI
 
     private void ActRotate() 
     {
+        entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Idle);
         destinationDirection = entity.CharacterComponentTarget.GetDirectionToTarget();
         RotateTowards();
     }
 
     private void ActMove()
     {
+        entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Run);
         // RotateToTargetInstant(entity.CharacterComponentCharge.GetDirectionToLastCharger());
         destinationDirection = entity.CharacterComponentTarget.GetDirectionToTarget();
         MoveTowards();
@@ -257,30 +267,13 @@ public class CharacterComponentAI
     private void PerformMoveNormal()
     {
         countActionsPeformed++;
-        if ((entity.CharacterComponentTarget.TargetEntity.transform.position - entity.transform.position).sqrMagnitude < rangeMeleeSqr)
-            move = entity.Character.CharacterComponentMove.MoveMelee;
-        else 
-            move = entity.Character.CharacterComponentMove.MoveRange;
-
-        PerformMove(move);
+        entity.CharacterComponentMovePerform.PerformMoveNormal();
     }
 
     private void PerformMoveSpecial()
     {
         countActionsPeformed = 0;
-        if ((entity.CharacterComponentTarget.TargetEntity.transform.position - entity.transform.position).sqrMagnitude < rangeMeleeSqr)
-            move = entity.CharacterComponentAIDecisionMove.GetSpecialMoveMeleeSecuencial();
-        else 
-            move = entity.CharacterComponentAIDecisionMove.GetSpecialMoveRangeSecuencial();
-
-        BattleManager.Instance.Battle.BattleComponentCutsceneBattle.PlayCutsceneMove(move);
-        PerformMove(move);
-    }
-
-    private void PerformMove(Move move)
-    {
-        entity.CharacterComponentStateLock.StartStateLock(move.MoveComponentFrame.FrameRecovery);
-        BattleManager.Instance.Battle.BattleComponentBullet.AddBullet(entity, move);
+        entity.CharacterComponentMovePerform.PerformMoveSpecialAI();
     }
 
     // setter
