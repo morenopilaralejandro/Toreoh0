@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using Aremoreno.Enums.Animation;
 using Aremoreno.Enums.Character;
 
 public class CharacterComponentStatusEffectBattle : MonoBehaviour
@@ -64,6 +65,7 @@ public class CharacterComponentStatusEffectBattle : MonoBehaviour
             case StatusEffectVolatile.Stunned:
                 entity.CharacterComponentCharge.SetIsCharging(false);
                 StartStun();
+                entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Stun);
                 break;
         }
     }
@@ -96,6 +98,7 @@ public class CharacterComponentStatusEffectBattle : MonoBehaviour
         switch(status)
         {
             case StatusEffectPermanent.Fainted:
+                entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Essence);
                 UIEvents.RaiseCharacterFainted(entity);
                 break;
         }

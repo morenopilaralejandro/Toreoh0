@@ -1,16 +1,31 @@
 using UnityEngine;
+using Aremoreno.Enums.Animation;
 
 public class CharacterComponentControllerTouchBattle : CharacterComponentControllerTouch
 {
     [SerializeField] private CharacterEntityBattle entity;
     public bool IsControlled;
-    private float rangeMeleeSqr;
     private Move move;
 
     public void Initialize()
     {
-        rangeMeleeSqr = entity.Character.CharacterComponentConfig.Config.RangeMelee * entity.Character.CharacterComponentConfig.Config.RangeMelee;
         // if (! is controlled) this.SetActive(false)
+    }
+
+    public override void LateUpdateInternal()
+    {
+        if (BattleManager.Instance.Battle.BattleComponentPause.IsPausedBattle) return;
+        base.LateUpdateInternal();
+        LateUpdateAnimation();
+    }
+
+    private void LateUpdateAnimation() 
+    {
+        if (entity.CharacterComponentStateLock.IsStateLocked) return;
+        if (IsMoving())
+            entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Run);
+        else
+            entity.CharacterComponentAnimationController.Play(CharacterAnimationBattleState.Idle);
     }
 
     public void SetIsControlled(bool isControlled) => IsControlled = isControlled;
@@ -25,16 +40,7 @@ public class CharacterComponentControllerTouchBattle : CharacterComponentControl
 
     protected override void ExecuteActionTap()
     {
-        if (!entity.CharacterComponentTarget.HasTarget) return;
-        entity.CharacterComponentModel.RotateInstant(entity.CharacterComponentTarget.GetDirectionToTarget());
-
-        if ((entity.CharacterComponentTarget.TargetEntity.transform.position - entity.transform.position).sqrMagnitude < rangeMeleeSqr)
-            move = entity.Character.CharacterComponentMove.MoveMelee;
-        else 
-            move = entity.Character.CharacterComponentMove.MoveRange;
-
-        entity.CharacterComponentStateLock.StartStateLock(move.MoveComponentFrame.FrameRecovery);
-        BattleManager.Instance.Battle.BattleComponentBullet.AddBullet(entity, move);
+        entity.CharacterComponentMovePerform.PerformMoveNormal();
         CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionTap");
     }
 
@@ -48,7 +54,6 @@ public class CharacterComponentControllerTouchBattle : CharacterComponentControl
     protected override void ExecuteActionSwipeDown()
     {
         CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeDown");
-        if (BattleManager.Instance.Battle.BattleComponentPause.IsPausedBattle) return;
         UIEvents.RaiseMenuBattleCommandOpenRequested();
     }
 

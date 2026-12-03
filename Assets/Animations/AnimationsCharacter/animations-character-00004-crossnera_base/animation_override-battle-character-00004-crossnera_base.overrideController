@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: animation_override-battle-character-00004-crossnera_base
+  m_Controller: {fileID: 9100000, guid: 1f46179f499e2f539a57bbe3bce78554, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 47473ef2696daf371ab2239953dd3f6f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f62951040e3bed2708d664e5f04da041, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8a6042147f25e24a78de698d42d03de8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b0ab068f45756af7d8917e2127d1f005, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7e8686705e05c45cb94cbddca4166b35, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a95424da19bb310efadf21ac2dd8ed2e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cef80cd01f2c6837986da51c7eed03fe, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fbb42cd4736af518181afd339c7c9c2a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fdf89cfe5b0e88dc5983d266883384cd, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 68a6f0d558d9db028b5e91d74174fbb6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 141b668557a6ec5bbb52e1d63ce2ff9f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c9ff90df4109b118f9cf00f497d8b13a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 06b75763e774f83e38c6fb9d0339f676, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9937c51169ada9c4e91343404640b3b7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5df503de4a40296ce8137050de217e32, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 72b973d5d458b8bd5a3f1e68c0784d18, type: 2}

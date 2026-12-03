@@ -53,6 +53,16 @@ namespace Aremoreno.Enums.Character
         Charge
     }
 
+    public enum CharacterStateBattle
+    {
+        Idle,
+        Move,
+        Attack,
+        Charge,
+        Stuned,
+        Fainted
+    }
+
     public enum AIState
     {
         Idle,

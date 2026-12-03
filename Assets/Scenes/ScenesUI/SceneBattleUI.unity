@@ -601,6 +601,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3741460253224313618, guid: 449aa504144bf96b7b1037daeb93651d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ded25b328832b7e36a9e1d6e8965afdd, type: 3}
     - target: {fileID: 5699856123615171326, guid: 449aa504144bf96b7b1037daeb93651d, type: 3}
       propertyPath: m_Name
       value: ButtonFloatSecondary
@@ -638,6 +642,10 @@ PrefabInstance:
     - target: {fileID: 4162763287876867081, guid: 5c0c12aa0def05cba8cadc72eb9493bd, type: 3}
       propertyPath: m_Name
       value: BattleCommandCanvasTop
+      objectReference: {fileID: 0}
+    - target: {fileID: 4162763287876867081, guid: 5c0c12aa0def05cba8cadc72eb9493bd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4344876185757812417, guid: 5c0c12aa0def05cba8cadc72eb9493bd, type: 3}
       propertyPath: m_text
@@ -1159,10 +1167,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuBattleCommand
   canvasGroupList:
-  - {fileID: 239761155}
   - {fileID: 436479854}
   gameObjectList:
-  - {fileID: 239761154}
   - {fileID: 436479853}
   defaultSelectable: {fileID: 1500611817}
   hasMemory: 0
