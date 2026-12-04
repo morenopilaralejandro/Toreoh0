@@ -15,13 +15,38 @@ MonoBehaviour:
   m_GroupName: AudioSfx
   m_GUID: 2d7f533ee16c552108ec5a88b4182b0c
   m_SerializeEntries:
+  - m_GUID: 21711dfb90699834ab4e8512b68e142f
+    m_Address: sfx-ui_cancel
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22db28fc9516300068c372d359824c9c
+    m_Address: sfx_move_beam_evil
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 25f0bc31877b73e0f9ecf7ba41477647
     m_Address: sfx-chest_open
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d9dd5d0a271af4c99de6354dd13ff0a
+    m_Address: sfx-move_earthquake
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3be6cace3139e39648d5d80e7b81b796
+    m_Address: sfx-whistle_single
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 65bee6a35a8e3e9f9bed04d93233caf9
     m_Address: sfx-ui_select
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b81f15c2c7e92ac981b4bc24860b41d
+    m_Address: sfx-whistle_double
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -35,6 +60,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95fff834543f8d752828475a82e3c5cf
+    m_Address: sfx-move_spiral
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ae53605a6e5c2402c89a0c6d98536e7c
     m_Address: sfx-ui_change
     m_ReadOnly: 0
@@ -42,6 +72,21 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: af1ebd35293708567ac39d6b88d15604
     m_Address: sfx-ui_menu_close
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afbc59b62df596393b62fda5e8523206
+    m_Address: sfx-move_beam_good
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b02c89243daa2f96b819d3e88f20ddb3
+    m_Address: sfx-move_ulti
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b68fc25a3d4b26c729feb2fdc6ead56a
+    m_Address: sfx-move_bullet
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -60,8 +105,28 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c65f0746d111ddd0b8e3c0d888fc966c
+    m_Address: sfx-move_bullet_double
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb9915522f131e0c387b5fc2a982864a
+    m_Address: sfx-move_claw
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cd7c3f4a57fb4df60b392dfdff736e9c
     m_Address: sfx-barrier_break_default
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc36510c152e7c0599a16a15b33c61c4
+    m_Address: sfx-move_sword
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dda3d26e00b861b7b9c99f1f33c96f04
+    m_Address: sfx-whistle_triple
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -70,8 +135,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3a4abf17c5aa2da894dfd738ae83b6a
+    m_Address: sfx-charge
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f40fd3cc9b6174aa29b3405d725f5edb
     m_Address: sfx-ui_menu_open
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7ac6772aa17cc848bed9d9232fcc23d
+    m_Address: sfx-move_triple
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

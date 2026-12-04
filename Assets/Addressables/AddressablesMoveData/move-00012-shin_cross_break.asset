@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00012-shin_cross_break
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00012-shin_cross_break
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_ulti
   Element: 4
   MoveCategory: 1
   MoveCommandType: 1

@@ -33,7 +33,11 @@ public class MenuBattleCommand : Menu
         if (input == InputNavigation.Back) OnButtonBackClicked();
     }
 
-    public void OnButtonBackClicked() => RequestClose();
+    public void OnButtonBackClicked() 
+    {
+        _ = AudioManager.Instance.SfxUI.Play("sfx-ui_menu_close");
+        RequestClose();
+    }
 
     // button
     public void OnButtonForfeitClicked() => UIEvents.RaiseMenuForfeitOpenRequested();

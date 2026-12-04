@@ -12,6 +12,7 @@ public class FeedbackAudioUIScrollRect : MonoBehaviour
     {
         scrollRect.onValueChanged.AddListener(OnScrollRectValueChanged);
         lastPosition = scrollRect.normalizedPosition;
+        threshold = threshold * threshold;
     }
 
     private void OnDestroy() 
@@ -21,7 +22,7 @@ public class FeedbackAudioUIScrollRect : MonoBehaviour
 
     private void OnScrollRectValueChanged(Vector2 pos) 
     {
-        if ((pos - lastPosition).sqrMagnitude < threshold) return;
+        if ((lastPosition - pos).sqrMagnitude < threshold) return;
         lastPosition = pos;
         _ = AudioManager.Instance.SfxUI.Play(valueChangedSfx);
     }

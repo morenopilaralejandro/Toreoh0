@@ -228,8 +228,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2035957884104381376}
   m_HandleRect: {fileID: 4959210430748924152}
   m_Direction: 2
-  m_Value: 1
-  m_Size: 0.8133333
+  m_Value: 0
+  m_Size: 0.81333333
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -394,6 +394,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1226897795267776238}
   - component: {fileID: 297910227910730038}
+  - component: {fileID: 4573813677937181032}
   m_Layer: 0
   m_Name: Item
   m_TagString: Untagged
@@ -471,6 +472,29 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 1
+--- !u!114 &4573813677937181032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5782977645121112590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96cb9c63affa05736973c97affc29539, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackAudioUIGeneric
+  enabledFlags: 256
+  pointerEnterSfx: 
+  pointerExitSfx: 
+  pointerDownSfx: 
+  pointerUpSfx: 
+  pointerClickSfx: 
+  beginDragSfx: 
+  endDragSfx: 
+  dropSfx: 
+  selectSfx: sfx-ui_select
+  submitSfx: sfx-ui_tap
 --- !u!1 &6190350746868511586
 GameObject:
   m_ObjectHideFlags: 0

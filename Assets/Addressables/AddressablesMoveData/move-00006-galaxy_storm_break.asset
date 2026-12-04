@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00006-galaxy_storm_break
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00006-galaxy_storm_break
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_ulti
   Element: 3
   MoveCategory: 1
   MoveCommandType: 1

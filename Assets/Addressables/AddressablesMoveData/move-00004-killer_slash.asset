@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00004-killer_slash
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00004-killer_slash
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_sword
   Element: 1
   MoveCategory: 1
   MoveCommandType: 1

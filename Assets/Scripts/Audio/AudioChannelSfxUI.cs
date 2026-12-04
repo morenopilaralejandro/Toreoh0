@@ -20,7 +20,7 @@ public class AudioChannelSfxUI : AudioChannel
     public override void Play(AudioClip clip)
     {
         float now = Time.unscaledTime;
-        if(now < config.MinIntervalPerSfxUI) return;
+        if(now < nextAllowedTime) return;
         nextAllowedTime = now + config.MinIntervalPerSfxUI;
         player.Play(clip, source, isLoop : isLoop);
     }

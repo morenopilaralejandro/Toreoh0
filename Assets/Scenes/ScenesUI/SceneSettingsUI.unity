@@ -624,7 +624,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 32, y: 32}
+  m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &167655899
 MonoBehaviour:
@@ -1549,6 +1549,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonSecondaryVideo
       objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
+      objectReference: {fileID: 0}
     - target: {fileID: 7540665661283177066, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -1888,6 +1896,14 @@ PrefabInstance:
     - target: {fileID: 3077577996191174028, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
       objectReference: {fileID: 0}
     - target: {fileID: 7540665661283177066, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -2276,6 +2292,14 @@ PrefabInstance:
       propertyPath: m_StringReference.m_TableReference.m_TableCollectionName
       value: GUID:735824408b5855db8be90f3ec8f1c914
       objectReference: {fileID: 0}
+    - target: {fileID: 5268624665282175979, guid: dd1f2d04e049ab8e88861e8eb99b18ec, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 5268624665282175979, guid: dd1f2d04e049ab8e88861e8eb99b18ec, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
+      objectReference: {fileID: 0}
     - target: {fileID: 6759780570884248379, guid: dd1f2d04e049ab8e88861e8eb99b18ec, type: 3}
       propertyPath: m_Name
       value: ButtonSidePrimary
@@ -2527,7 +2551,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 32, y: 32}
+  m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1171309002
 MonoBehaviour:
@@ -2939,6 +2963,7 @@ MonoBehaviour:
   gameObjectList:
   - {fileID: 1930929196}
   - {fileID: 1427214168}
+  listScrollRect: []
   defaultSelectable: {fileID: 0}
   hasMemory: 0
   isCloseAllPreviousOnBack: 0
@@ -3239,6 +3264,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonSecondaryGeneral
       objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
+      objectReference: {fileID: 0}
     - target: {fileID: 7540665661283177066, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -3527,7 +3560,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 32, y: 32}
+  m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1778574601
 MonoBehaviour:
@@ -3808,7 +3841,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 32, y: 32}
+  m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1815447851
 MonoBehaviour:
@@ -4489,6 +4522,18 @@ PrefabInstance:
     - target: {fileID: 3077577996191174028, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_Name
       value: ButtonSecondaryAudio
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
+      objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: pointerClickSfx
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5922652657785802407, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_Enabled

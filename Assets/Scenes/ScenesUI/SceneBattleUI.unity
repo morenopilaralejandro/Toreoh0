@@ -1170,6 +1170,8 @@ MonoBehaviour:
   - {fileID: 436479854}
   gameObjectList:
   - {fileID: 436479853}
+  listScrollRect:
+  - {fileID: 1100355806}
   defaultSelectable: {fileID: 1500611817}
   hasMemory: 0
   isCloseAllPreviousOnBack: 0
@@ -1428,6 +1430,8 @@ MonoBehaviour:
   gameObjectList:
   - {fileID: 1913610223}
   - {fileID: 573438176}
+  listScrollRect:
+  - {fileID: 725576121}
   defaultSelectable: {fileID: 1814176988}
   hasMemory: 0
   isCloseAllPreviousOnBack: 0
@@ -2880,6 +2884,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7627574513054646900, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7713090001292247698, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -2891,6 +2899,10 @@ PrefabInstance:
     - target: {fileID: 7713090001292247698, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8838095037977753439, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8950572299876402908, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_AnchorMax.x
@@ -2909,10 +2921,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9118883219567414273, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9118883219567414273, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_MovementType
       value: 2
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2875308238800864921, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+    - {fileID: 7627574513054646900, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+    - {fileID: 8838095037977753439, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1357594154727423625, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
@@ -2925,6 +2944,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5422749842042355140, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
   m_PrefabInstance: {fileID: 1100232469}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1100355806 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9118883219567414273, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+  m_PrefabInstance: {fileID: 1100232469}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ScrollRect
 --- !u!224 &1125494622 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6222243543722701217, guid: 5c0c12aa0def05cba8cadc72eb9493bd, type: 3}
@@ -3604,6 +3634,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonSecondary
       objectReference: {fileID: 0}
+    - target: {fileID: 4496767584333299036, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
+      propertyPath: enabledFlags
+      value: 256
+      objectReference: {fileID: 0}
     - target: {fileID: 7540665661283177066, guid: 1ff231f6b3db5a31794b2cf84a048f6c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -4234,6 +4268,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonPrimary
       objectReference: {fileID: 0}
+    - target: {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
+      objectReference: {fileID: 0}
     - target: {fileID: 4196410868158868575, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
       propertyPath: m_StringReference.m_TableEntryReference.m_KeyId
       value: 8378817892327426
@@ -4350,7 +4392,8 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -4689,6 +4732,7 @@ MonoBehaviour:
   - {fileID: 1832686217}
   gameObjectList:
   - {fileID: 1832686213}
+  listScrollRect: []
   defaultSelectable: {fileID: 54934774}
   hasMemory: 0
   isCloseAllPreviousOnBack: 0

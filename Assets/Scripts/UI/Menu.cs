@@ -10,6 +10,7 @@ public abstract class Menu : MonoBehaviour, IMenuClosable
 
     [SerializeField] protected List<CanvasGroup> canvasGroupList;
     [SerializeField] protected List<GameObject> gameObjectList;
+    [SerializeField] protected List<ScrollRect> listScrollRect;
     [SerializeField] protected Selectable defaultSelectable;
     [SerializeField] protected bool hasMemory = true;
     [SerializeField] protected bool isCloseAllPreviousOnBack = false;
@@ -119,6 +120,9 @@ public abstract class Menu : MonoBehaviour, IMenuClosable
     {
         foreach (var canvasGroup in canvasGroupList) 
             UIUtils.SetCanvasGroupInteractable(canvasGroup, isInteractable);
+
+        foreach (var scrollRect in listScrollRect)
+            scrollRect.enabled = isInteractable;
 
         if (isHiddenWhenNotInterable) SetVisible(isInteractable);
         if (isInteractable && !wasInteractable) OnGainedInput();

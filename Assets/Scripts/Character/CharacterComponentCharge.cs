@@ -55,10 +55,15 @@ public class CharacterComponentCharge
     public void SetIsCharging(bool boolValue)
     {
         IsCharging = boolValue;
-        if (IsCharging)
+        if (IsCharging) 
+        {
             SpeedMovementChargeMultiplier = speedMovementChargeMultiplierCharging;
+            _ = AudioManager.Instance.Sfx.Play("sfx-charge");
+        }
         else
+        {
             SpeedMovementChargeMultiplier = speedMovementChargeMultiplierDefault;
+        }
     }
 
     public void SetLastChargerEntity(CharacterEntityBattle entity)

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00003-twin_band
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00003-twin_band
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_bullet_double
   Element: 5
   MoveCategory: 0
   MoveCommandType: 1

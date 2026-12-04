@@ -15,11 +15,11 @@ public class SelectorMoveActionClickPerform : ISelectorActionClick<Move>
             UIEvents.RaiseMenuBattleCommandCloseRequested();
             // TODO clear state lock for combos
             Entity.CharacterComponentMovePerform.PerformMove(obj);
+            _ = AudioManager.Instance.SfxUI.Play("sfx-ui_tap");
         } 
         else 
         {
-            CustomLog.Error($"[SelectorMoveActionClickPerform] cant afford");
-            // TODO play sfx
+            _ = AudioManager.Instance.SfxUI.Play("sfx-ui_cancel");
         }
     }
 }

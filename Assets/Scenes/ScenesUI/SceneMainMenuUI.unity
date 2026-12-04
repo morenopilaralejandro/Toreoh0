@@ -135,6 +135,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonPrimaryBattle
       objectReference: {fileID: 0}
+    - target: {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+      propertyPath: enabledFlags
+      value: 776
+      objectReference: {fileID: 0}
+    - target: {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+      propertyPath: pointerUpSfx
+      value: sfx-ui_tap
+      objectReference: {fileID: 0}
     - target: {fileID: 4196410868158868575, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
       propertyPath: m_StringReference.m_TableEntryReference.m_KeyId
       value: 21083258751819776
@@ -403,6 +411,7 @@ MonoBehaviour:
   gameObjectList:
   - {fileID: 636348451}
   - {fileID: 229036420}
+  listScrollRect: []
   defaultSelectable: {fileID: 1025721072}
   hasMemory: 0
   isCloseAllPreviousOnBack: 0
@@ -412,8 +421,8 @@ MonoBehaviour:
   isHiddenWhenCovered: 0
   isDimmedWhenCovered: 0
   dimmedAlpha: 0.5
-  sfxOpen: sfx-ui_menu_open
-  sfxClose: sfx-ui_menu_close
+  sfxOpen: 
+  sfxClose: 
 --- !u!225 &229036422
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -762,8 +771,20 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 394520825486518857, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1357594154727423625, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1535075823164931070, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2425994543948458406, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3019562131235840459, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
@@ -774,13 +795,17 @@ PrefabInstance:
       propertyPath: m_SizeDelta.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3019562131235840459, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4460181539831744117, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_Name
       value: ScrollView
       objectReference: {fileID: 0}
     - target: {fileID: 4731685155131610712, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_Size
-      value: 0.99999994
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4834566722394551302, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_AnchorMax.x
@@ -792,6 +817,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4834566722394551302, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4834566722394551302, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5422749842042355140, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
@@ -882,6 +911,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7713090001292247698, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8950572299876402908, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -902,7 +935,10 @@ PrefabInstance:
       propertyPath: m_MovementType
       value: 2
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2875308238800864921, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+    - {fileID: 7627574513054646900, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
+    - {fileID: 8838095037977753439, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1357594154727423625, guid: 7697e4e9bb2efee34902147596bd3ecc, type: 3}
