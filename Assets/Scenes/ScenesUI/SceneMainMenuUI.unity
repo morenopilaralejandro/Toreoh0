@@ -135,14 +135,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ButtonPrimaryBattle
       objectReference: {fileID: 0}
-    - target: {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
-      propertyPath: enabledFlags
-      value: 776
-      objectReference: {fileID: 0}
-    - target: {fileID: 3807524857467106836, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
-      propertyPath: pointerUpSfx
-      value: sfx-ui_tap
-      objectReference: {fileID: 0}
     - target: {fileID: 4196410868158868575, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
       propertyPath: m_StringReference.m_TableEntryReference.m_KeyId
       value: 21083258751819776
@@ -262,7 +254,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2307374654428153540, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 683348784}
   m_SourcePrefab: {fileID: 100100000, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
 --- !u!224 &100147735 stripped
 RectTransform:
@@ -423,6 +418,7 @@ MonoBehaviour:
   dimmedAlpha: 0.5
   sfxOpen: 
   sfxClose: 
+  audioClip: {fileID: 8300000, guid: 37b2d441d15e592b98f8c3317bedd659, type: 3}
 --- !u!225 &229036422
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -573,6 +569,36 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!1 &683348777 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2307374654428153540, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+  m_PrefabInstance: {fileID: 100147734}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &683348781 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7067663574560381218, guid: 962e4a2f39463ff05a63f151b74d95e9, type: 3}
+  m_PrefabInstance: {fileID: 100147734}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683348777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+--- !u!114 &683348784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683348777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13cf9cb77707a786daee45c50e41581b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackAudioUIButton
+  button: {fileID: 683348781}
+  sfxClick: sfx-ui_tap
 --- !u!1 &710855032
 GameObject:
   m_ObjectHideFlags: 0

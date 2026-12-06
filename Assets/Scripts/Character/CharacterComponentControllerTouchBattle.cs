@@ -53,6 +53,7 @@ public class CharacterComponentControllerTouchBattle : CharacterComponentControl
 
     protected override void ExecuteActionSwipeDown()
     {
+        if (BattleManager.Instance.Battle.BattleComponentPause.IsPausedBattle) return;
         CustomLog.Error($"[CharacterControllerComponentTouchBattle] ExecuteActionSwipeDown");
         UIEvents.RaiseMenuBattleCommandOpenRequested();
     }

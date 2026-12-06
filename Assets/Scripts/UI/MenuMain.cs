@@ -5,11 +5,14 @@ public class MenuMain : Menu
 {
     //[Header("UI References")]
     //[SerializeField] private DialogBoxUI dialogBox;
+    [SerializeField] private AudioClip audioClip;
 
     // Lifecycle
     protected override void Start() 
     {
         base.Start();
+        if (!AudioManager.Instance.Bgm.IsPlayingClip(audioClip))
+            AudioManager.Instance.Bgm.Play(audioClip);
         menuManager.OpenMenu(this);
     }
 
