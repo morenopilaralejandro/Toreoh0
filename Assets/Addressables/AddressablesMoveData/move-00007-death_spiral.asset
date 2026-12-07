@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00007-death_spiral
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00007-death_spiral
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_spiral
   Element: 4
   MoveCategory: 0
   MoveCommandType: 0

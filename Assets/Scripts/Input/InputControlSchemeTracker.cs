@@ -18,7 +18,7 @@ public class InputControlSchemeTracker
         this.config = config;
         BuildMap(mappings);
         playerInput.onControlsChanged += OnControlsChanged;
-        // OnControlsChanged(playerInput);
+        OnControlsChanged(playerInput);
     }
 
     private void OnControlsChanged(PlayerInput playerInput) 

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00008-nera_wide_claw
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00008-nera_wide_claw
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_earthquake
   Element: 4
   MoveCategory: 1
   MoveCommandType: 0

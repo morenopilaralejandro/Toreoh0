@@ -22,6 +22,7 @@ public class BattleComponentMessage
     {
         StopCoroutine();
         battle.BattleComponentPause.PauseBattle();
+        _ = AudioManager.Instance.Sfx.Play(config.DictBattleMessageMapping[battleMessage].AddressSfx);
         UIEvents.RaiseBattleMessageStarted(battleMessage);
         sceneLoaderManager.StartCoroutineHelper(ExecuteCoroutine(config.DictBattleMessageMapping[battleMessage].Duration));
     }

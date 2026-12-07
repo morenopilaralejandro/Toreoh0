@@ -33,8 +33,7 @@ public class Bootstrap : MonoBehaviour
             else
                 SceneLoaderManager.Instance.LoadGroup("SceneGroupData-MainMenu");
         #else
-            // SceneLoader.Instance.LoadGroup("SceneGroupData-MainMenu");
-            SceneLoaderManager.Instance.LoadGroup("SceneGroupData-DebugMainMenu");
+            SceneLoaderManager.Instance.LoadGroup("SceneGroupData-MainMenu");
         #endif
 
         await SceneManager.UnloadSceneAsync("SceneLoadingScreen");

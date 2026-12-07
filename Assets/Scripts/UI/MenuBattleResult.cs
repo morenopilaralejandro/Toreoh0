@@ -17,6 +17,7 @@ public class MenuBattleResult : Menu
         if (BattleArgs.BattleResultSaveData == null) return;
         battleResult = new BattleResult(BattleArgs.BattleResultSaveData);
         PopulateUI();
+        AudioManager.Instance.Bgm.Stop();
         menuManager.OpenMenu(this);
     }
 

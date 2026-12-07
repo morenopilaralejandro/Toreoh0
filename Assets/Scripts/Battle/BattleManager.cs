@@ -65,6 +65,7 @@ public class BattleManager : MonoBehaviour, IAsyncSceneLoader
         BattleEvents.RaiseBattleStarted(Battle);
         Battle.BattleComponentMessage.PlayMessage(BattleMessage.Fight);
         isInitialized = true;
+        _ = AudioManager.Instance.Bgm.Play("bgm-battle_crossnera");
     }
 
     // Instantiate

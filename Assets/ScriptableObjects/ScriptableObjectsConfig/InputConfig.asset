@@ -20,6 +20,6 @@ MonoBehaviour:
   - ControlSchemeName: Touch
     ControlScheme: 2
   GroundY: 0
-  SwipeMagnitudeMin: 10
+  SwipeMagnitudeMin: 45
   TapDistanceMax: 0.001
   IsDebugTouchInput: 1

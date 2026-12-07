@@ -10,7 +10,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3342418177145420596, guid: 92f3841905b7f9673a2528146d38c03f, type: 3}
       propertyPath: m_Name
-      value: Button
+      value: ButtonPrimary
       objectReference: {fileID: 0}
     - target: {fileID: 7984321057387941214, guid: 92f3841905b7f9673a2528146d38c03f, type: 3}
       propertyPath: m_Pivot.x

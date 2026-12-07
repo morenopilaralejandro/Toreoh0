@@ -225,6 +225,7 @@ MonoBehaviour:
   ListBattleMessageMapping:
   - BattleMessage: 0
     Duration: 1
+    AddressSfx: sfx-whistle_single
     ListMappingReference:
     - Style: 0
       LocalizedString:
@@ -264,6 +265,7 @@ MonoBehaviour:
         m_WaitForCompletion: 0
   - BattleMessage: 1
     Duration: 1
+    AddressSfx: sfx-whistle_triple
     ListMappingReference:
     - Style: 0
       LocalizedString:

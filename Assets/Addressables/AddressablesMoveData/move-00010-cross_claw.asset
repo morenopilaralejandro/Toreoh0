@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: move-00010-cross_claw
   m_EditorClassIdentifier: Assembly-CSharp::MoveData
   MoveId: move-00010-cross_claw
-  SfxAddress: sfx-ui_select
+  SfxAddress: sfx-move_claw
   Element: 4
   MoveCategory: 1
   MoveCommandType: 1

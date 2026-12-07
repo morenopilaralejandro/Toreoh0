@@ -8,7 +8,7 @@ public class FeedbackAudioUIScrollbar : MonoBehaviour
     [SerializeField] private float threshold = 0.02f;
     private float lastValue;
 
-    private void Awake() 
+    private void Start() 
     {
         scrollbar.onValueChanged.AddListener(OnScrollbarValueChanged);
         lastValue = scrollbar.value;

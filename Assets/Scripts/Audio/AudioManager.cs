@@ -66,7 +66,7 @@ public class AudioManager : MonoBehaviour
 
         Bgm = new AudioChannelBgm(
             config,
-            sourceSfxDefault,
+            sourceBgm,
             loaderWithoutCache,
             player,
             isLoop : true);

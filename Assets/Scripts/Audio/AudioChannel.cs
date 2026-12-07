@@ -21,6 +21,7 @@ public abstract class AudioChannel
         this.loader = loader;
         this.player = player;
         this.isLoop = isLoop;
+        source.loop = isLoop;
     }
 
     public virtual void Play(AudioClip clip) => player.Play(clip, source, isLoop : isLoop);
